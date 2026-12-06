@@ -1,0 +1,677 @@
+team_id,league_id,league_level,country
+1,13,1,England
+2,13,1,England
+3,14,2,England
+4,60,3,England
+5,13,1,England
+7,13,1,England
+8,13,1,England
+9,13,1,England
+10,13,1,England
+11,13,1,England
+12,14,2,England
+13,13,1,England
+14,13,1,England
+15,14,2,England
+17,13,1,England
+18,13,1,England
+19,13,1,England
+21,19,1,Germany
+22,19,1,Germany
+23,19,1,Germany
+25,19,1,Germany
+27,20,2,Germany
+28,20,2,Germany
+29,20,2,Germany
+31,19,1,Germany
+32,19,1,Germany
+33,2076,3,Germany
+34,19,1,Germany
+36,19,1,Germany
+38,19,1,Germany
+39,31,1,Italy
+44,31,1,Italy
+45,31,1,Italy
+46,31,1,Italy
+47,31,1,Italy
+48,31,1,Italy
+50,32,2,Italy
+52,31,1,Italy
+54,31,1,Italy
+55,31,1,Italy
+57,16,1,France
+58,17,2,France
+59,17,2,France
+62,17,2,France
+64,16,1,France
+65,16,1,France
+66,16,1,France
+68,17,2,France
+69,16,1,Monaco
+70,16,1,France
+71,16,1,France
+72,16,1,France
+73,16,1,France
+74,16,1,France
+76,16,1,France
+77,50,1,Scotland
+78,50,1,Scotland
+80,50,1,Scotland
+81,50,1,Scotland
+82,50,1,Scotland
+83,50,1,Scotland
+86,50,1,Scotland
+88,14,2,England
+89,60,3,England
+91,60,3,England
+92,61,4,England
+94,60,3,England
+95,13,1,England
+97,14,2,England
+106,14,2,England
+109,14,2,England
+110,13,1,England
+121,61,4,England
+127,60,3,England
+142,61,4,England
+143,60,3,England
+144,13,1,England
+149,60,3,England
+159,20,2,Germany
+160,19,1,Germany
+165,20,2,Germany
+166,19,1,Germany
+169,19,1,Germany
+171,20,2,Germany
+175,19,1,Germany
+181,50,1,Scotland
+189,31,1,Italy
+190,32,2,Italy
+191,80,1,Austria
+199,32,2,Italy
+203,32,2,Italy
+205,32,2,Italy
+206,31,1,Italy
+209,80,1,Austria
+210,17,2,France
+211,317,1,Croatia
+217,16,1,France
+219,16,1,France
+224,17,2,France
+226,17,2,France
+229,4,1,Belgium
+230,4,1,Belgium
+231,4,1,Belgium
+232,4,1,Belgium
+234,308,1,Portugal
+236,308,1,Portugal
+237,308,1,Portugal
+240,53,1,Spain
+241,53,1,Spain
+243,53,1,Spain
+244,54,2,Spain
+245,10,1,Netherlands
+246,10,1,Netherlands
+247,10,1,Netherlands
+252,80,1,Austria
+254,80,1,Austria
+256,80,1,Austria
+260,54,2,Spain
+263,317,1,Croatia
+266,319,1,Czech Republic
+267,319,1,Czech Republic
+269,1,1,Denmark
+270,1,1,Denmark
+271,1,1,Denmark
+272,1,1,Denmark
+278,63,1,Greece
+294,16,1,France
+298,41,1,Norway
+299,41,1,Norway
+300,41,1,Norway
+301,66,1,Poland
+305,65,1,Republic of Ireland
+306,65,1,Republic of Ireland
+308,330,1,Romania
+310,330,1,Romania
+319,56,1,Sweden
+320,56,1,Sweden
+322,189,1,Switzerland
+324,189,1,Switzerland
+325,68,1,Turkey
+326,68,1,Turkey
+327,68,1,Turkey
+347,31,1,Italy
+357,60,3,England
+361,61,4,England
+378,16,1,France
+379,16,1,France
+381,61,4,England
+383,7,1,Brazil
+393,63,1,Greece
+417,41,1,Norway
+418,41,1,Norway
+420,66,1,Poland
+423,65,1,Republic of Ireland
+432,56,1,Sweden
+433,56,1,Sweden
+436,68,1,Turkey
+445,65,1,Northern Ireland
+448,53,1,Spain
+449,53,1,Spain
+450,53,1,Spain
+452,53,1,Spain
+453,53,1,Spain
+456,54,2,Spain
+457,53,1,Spain
+459,54,2,Spain
+461,53,1,Spain
+462,53,1,Spain
+463,54,2,Spain
+467,54,2,Spain
+468,53,1,Spain
+472,54,2,Spain
+479,53,1,Spain
+480,53,1,Spain
+481,53,1,Spain
+483,53,1,Spain
+485,20,2,Germany
+487,2076,3,Germany
+492,2076,3,Germany
+503,2076,3,Germany
+506,2076,3,Germany
+518,308,1,Portugal
+523,2076,3,Germany
+526,2076,3,Germany
+543,20,2,Germany
+561,60,3,England
+563,65,1,Republic of Ireland
+567,7,1,Brazil
+570,32,2,Italy
+573,54,2,Spain
+576,20,2,Germany
+580,2076,3,Germany
+598,7,1,Brazil
+605,350,1,Saudi Arabia
+607,350,1,Saudi Arabia
+614,16,1,France
+621,50,1,Scotland
+631,50,1,Scotland
+634,10,1,Netherlands
+645,10,1,Netherlands
+647,10,1,Netherlands
+670,4,1,Belgium
+673,4,1,Belgium
+674,4,1,Belgium
+680,4,1,Belgium
+681,4,1,Belgium
+682,4,1,Belgium
+687,39,1,United States
+688,39,1,United States
+689,39,1,United States
+691,39,1,United States
+693,39,1,United States
+694,39,1,United States
+695,39,1,United States
+696,39,1,United States
+697,39,1,United States
+698,39,1,United States
+700,56,1,Sweden
+702,56,1,Sweden
+708,56,1,Sweden
+710,56,1,Sweden
+711,56,1,Sweden
+741,68,1,Turkey
+744,308,1,Portugal
+746,68,1,Turkey
+780,80,1,Austria
+781,80,1,Austria
+819,1,1,Denmark
+820,1,1,Denmark
+834,65,1,Republic of Ireland
+837,65,1,Republic of Ireland
+873,66,1,Poland
+894,189,1,Switzerland
+896,189,1,Switzerland
+897,189,1,Switzerland
+898,189,1,Switzerland
+900,189,1,Switzerland
+918,41,1,Norway
+920,41,1,Norway
+922,41,1,Norway
+981,83,1,Korea Republic
+982,83,1,Korea Republic
+983,83,1,Korea Republic
+1013,353,1,Argentina
+1035,7,1,Brazil
+1039,7,1,Brazil
+1041,7,1,Brazil
+1043,7,1,Brazil
+1048,7,1,Brazil
+1053,7,1,Brazil
+1438,308,1,Portugal
+1439,56,1,Sweden
+1443,1,1,Denmark
+1446,1,1,Denmark
+1456,41,1,Norway
+1463,41,1,Norway
+1473,83,1,Korea Republic
+1474,83,1,Korea Republic
+1477,83,1,Korea Republic
+1478,83,1,Korea Republic
+1480,61,4,England
+1516,1,1,Denmark
+1530,16,1,France
+1569,66,1,Poland
+1572,65,1,Republic of Ireland
+1596,56,1,Sweden
+1713,189,1,Switzerland
+1738,17,2,France
+1744,32,2,Italy
+1745,32,2,Italy
+1746,31,1,Italy
+1750,4,1,Belgium
+1755,41,1,Norway
+1756,41,1,Norway
+1757,41,1,Norway
+1786,1,1,Denmark
+1787,80,1,Austria
+1788,1,1,Denmark
+1790,60,3,England
+1792,14,2,England
+1793,14,2,England
+1794,14,2,England
+1795,14,2,England
+1796,14,2,England
+1797,14,2,England
+1798,60,3,England
+1799,13,1,England
+1800,14,2,England
+1801,14,2,England
+1802,61,4,England
+1803,61,4,England
+1804,61,4,England
+1805,17,2,France
+1806,14,2,England
+1807,60,3,England
+1808,13,1,England
+1809,16,1,France
+1813,17,2,France
+1814,17,2,France
+1815,16,1,France
+1816,17,2,France
+1819,17,2,France
+1824,19,1,Germany
+1825,2076,3,Germany
+1831,19,1,Germany
+1832,20,2,Germany
+1837,31,1,Italy
+1842,32,2,Italy
+1843,32,2,Italy
+1847,32,2,Italy
+1848,32,2,Italy
+1853,54,2,Spain
+1854,54,2,Spain
+1860,53,1,Spain
+1861,53,1,Spain
+1871,66,1,Poland
+1874,64,1,Hungary
+1876,353,1,Argentina
+1877,353,1,Argentina
+1884,63,1,Greece
+1887,308,1,Portugal
+1888,308,1,Portugal
+1892,308,1,Portugal
+1893,308,1,Portugal
+1896,308,1,Portugal
+1898,308,1,Portugal
+1903,10,1,Netherlands
+1905,10,1,Netherlands
+1906,10,1,Netherlands
+1908,10,1,Netherlands
+1909,10,1,Netherlands
+1910,10,1,Netherlands
+1913,10,1,Netherlands
+1915,10,1,Netherlands
+1917,14,2,England
+1919,14,2,England
+1923,14,2,England
+1925,13,1,England
+1926,14,2,England
+1928,60,3,England
+1929,60,3,England
+1930,61,4,England
+1931,61,4,England
+1932,60,3,England
+1933,60,3,England
+1934,61,4,England
+1935,61,4,England
+1936,60,3,England
+1938,60,3,England
+1939,14,2,England
+1940,61,4,England
+1941,61,4,England
+1943,13,1,England
+1944,60,3,England
+1947,62,5,Wales
+1951,60,3,England
+1952,14,2,England
+1955,61,4,England
+1958,61,4,England
+1960,14,2,Wales
+1961,14,2,Wales
+1962,60,3,England
+1968,53,1,Spain
+1971,10,1,Netherlands
+2013,4,1,Belgium
+2014,4,1,Belgium
+2017,80,1,Austria
+2023,54,2,Spain
+2055,83,1,Korea Republic
+2056,83,1,Korea Republic
+10020,308,1,Portugal
+10029,19,1,Germany
+10030,20,2,Germany
+10031,308,1,Portugal
+10032,189,1,Switzerland
+10846,54,2,Spain
+15001,1,1,Denmark
+15005,4,1,Belgium
+15009,80,1,Austria
+15015,60,3,England
+15040,80,1,Austria
+15048,61,4,England
+100081,4,1,Belgium
+100087,4,1,Belgium
+100135,318,1,Cyprus
+100325,322,1,Finland
+100409,19,1,Germany
+100628,10,1,Netherlands
+100632,10,1,Netherlands
+100646,10,1,Netherlands
+100759,330,1,Romania
+100761,330,1,Romania
+100804,50,1,Scotland
+100805,50,1,Scotland
+100851,54,2,Spain
+100888,54,2,Spain
+101007,68,1,Turkey
+101014,68,1,Turkey
+101016,68,1,Turkey
+101020,68,1,Turkey
+101028,68,1,Turkey
+101033,68,1,Turkey
+101041,68,1,Turkey
+101047,332,1,Ukraine
+101059,332,1,Ukraine
+101083,353,1,Argentina
+101084,353,1,Argentina
+101085,353,1,Argentina
+101088,353,1,Argentina
+101099,336,1,Colombia
+101100,336,1,Colombia
+101101,336,1,Colombia
+101102,336,1,Colombia
+101103,336,1,Colombia
+101108,337,1,Paraguay
+101110,338,1,Uruguay
+101112,39,1,Canada
+110062,53,1,Spain
+110069,54,2,Spain
+110075,330,1,Romania
+110078,330,1,Romania
+110093,353,1,Argentina
+110178,20,2,Germany
+110194,2076,3,Germany
+110313,60,3,England
+110321,17,2,France
+110329,20,2,Germany
+110373,31,1,Italy
+110374,31,1,Italy
+110394,353,1,Argentina
+110395,353,1,Argentina
+110396,353,1,Argentina
+110404,353,1,Argentina
+110406,353,1,Argentina
+110456,17,2,France
+110468,319,1,Czech Republic
+110482,2076,3,Germany
+110500,20,2,Germany
+110501,2076,3,Germany
+110502,20,2,Germany
+110532,2076,3,Germany
+110556,32,2,Italy
+110569,17,2,France
+110580,353,1,Argentina
+110581,353,1,Argentina
+110587,2076,3,Germany
+110588,20,2,Germany
+110592,2076,3,Germany
+110597,2076,3,Germany
+110636,20,2,Germany
+110645,2076,3,Germany
+110676,2076,3,Germany
+110691,2076,3,Germany
+110724,4,1,Belgium
+110738,32,2,Italy
+110741,31,1,Italy
+110745,66,1,Poland
+110746,66,1,Poland
+110747,66,1,Poland
+110749,66,1,Poland
+110750,330,1,Romania
+110751,330,1,Romania
+110752,330,1,Romania
+110765,83,1,Korea Republic
+110770,189,1,Switzerland
+110776,68,1,Turkey
+110799,61,4,England
+110816,330,1,Romania
+110827,54,2,Spain
+110831,54,2,Spain
+110832,54,2,Spain
+110839,54,2,Spain
+110890,61,4,England
+110902,54,2,Spain
+110929,347,1,South Africa
+110930,347,1,South Africa
+110935,347,1,South Africa
+110955,2012,1,China PR
+110969,2017,1,Bolivia
+110970,2017,1,Bolivia
+110974,2017,1,Bolivia
+110975,335,1,Chile
+110977,335,1,Chile
+110980,335,1,Chile
+110981,2018,1,Ecuador
+110984,2018,1,Ecuador
+110986,2018,1,Ecuador
+110989,2019,1,Venezuela
+110990,2019,1,Venezuela
+111001,338,1,Uruguay
+111008,337,1,Paraguay
+111010,2020,1,Peru
+111011,2020,1,Peru
+111013,2020,1,Peru
+111016,2020,1,Peru
+111019,353,1,Argentina
+111052,7,1,Brazil
+111059,7,1,Brazil
+111065,39,1,United States
+111083,66,1,Poland
+111086,66,1,Poland
+111088,66,1,Poland
+111091,66,1,Poland
+111092,66,1,Poland
+111117,68,1,Turkey
+111131,65,1,Republic of Ireland
+111132,65,1,Republic of Ireland
+111138,39,1,United States
+111139,39,1,Canada
+111140,39,1,United States
+111144,39,1,United States
+111235,20,2,Germany
+111239,2076,3,Germany
+111325,338,1,Uruguay
+111326,338,1,Uruguay
+111332,2019,1,Venezuela
+111334,2020,1,Peru
+111339,68,1,Turkey
+111393,351,1,Australia
+111395,351,1,Australia
+111396,351,1,Australia
+111397,351,1,Australia
+111398,351,1,Australia
+111399,351,1,Australia
+111400,351,1,Australia
+111434,31,1,Italy
+111539,308,1,Portugal
+111629,2149,1,India
+111651,39,1,Canada
+111657,32,2,Italy
+111659,17,2,France
+111674,350,1,Saudi Arabia
+111701,2013,1,United Arab Emirates
+111706,353,1,Argentina
+111707,353,1,Argentina
+111708,353,1,Argentina
+111710,353,1,Argentina
+111711,353,1,Argentina
+111715,353,1,Argentina
+111716,353,1,Argentina
+111722,336,1,Colombia
+111724,2012,1,China PR
+111766,351,1,New Zealand
+111768,2012,1,China PR
+111769,2012,1,China PR
+111773,2012,1,China PR
+111774,2012,1,China PR
+111779,2012,1,China PR
+111811,31,1,Italy
+111817,17,2,France
+111822,80,1,Austria
+111839,2012,1,China PR
+111928,39,1,United States
+111974,31,1,Italy
+111993,32,2,Italy
+112001,7,1,Brazil
+112026,32,2,Italy
+112072,56,1,Sweden
+112080,337,1,Paraguay
+112096,350,1,Saudi Arabia
+112115,83,1,Korea Republic
+112119,7,1,Brazil
+112120,68,1,Turkey
+112126,56,1,Sweden
+112134,39,1,United States
+112139,350,1,Saudi Arabia
+112163,2012,1,China PR
+112168,32,2,Italy
+112172,19,1,Germany
+112184,338,1,Uruguay
+112199,41,1,Norway
+112222,61,4,England
+112224,351,1,Australia
+112254,61,4,Wales
+112259,61,4,England
+112260,60,3,England
+112378,2012,1,China PR
+112390,350,1,Saudi Arabia
+112392,350,1,Saudi Arabia
+112393,350,1,Saudi Arabia
+112408,350,1,Saudi Arabia
+112427,351,1,Australia
+112429,2012,1,China PR
+112472,7,1,Brazil
+112494,32,2,Italy
+112505,66,1,Poland
+112511,66,1,Poland
+112513,308,1,Portugal
+112533,335,1,Chile
+112535,335,1,Chile
+112540,2012,1,China PR
+112541,2012,1,China PR
+112552,17,2,France
+112558,83,1,Korea Republic
+112572,350,1,Saudi Arabia
+112584,335,1,Chile
+112585,335,1,Chile
+112606,39,1,United States
+112670,353,1,Argentina
+112671,337,1,Paraguay
+112689,353,1,Argentina
+112695,4,1,Belgium
+112713,353,1,Argentina
+112716,337,1,Paraguay
+112791,32,2,Italy
+112809,308,1,Portugal
+112828,39,1,United States
+112853,2019,1,Venezuela
+112883,350,1,Saudi Arabia
+112885,39,1,United States
+112893,39,1,United States
+112908,2018,1,Ecuador
+112914,2019,1,Venezuela
+112965,353,1,Argentina
+112978,2012,1,China PR
+112985,2012,1,China PR
+112990,350,1,Saudi Arabia
+112996,39,1,United States
+113040,2149,1,India
+113044,353,1,Argentina
+113057,350,1,Saudi Arabia
+113058,350,1,Saudi Arabia
+113142,68,1,Turkey
+113146,2149,1,India
+113149,39,1,United States
+113182,330,1,Romania
+113217,350,1,Saudi Arabia
+113257,2149,1,India
+113297,2149,1,India
+113298,2149,1,India
+113299,2149,1,India
+113300,2149,1,India
+113301,2149,1,India
+113302,2149,1,India
+113345,350,1,Saudi Arabia
+113378,330,1,Romania
+113380,330,1,Romania
+113387,330,1,Romania
+113458,56,1,Sweden
+113459,41,1,Norway
+113743,56,1,Sweden
+113796,68,1,Turkey
+113892,56,1,Sweden
+113926,61,4,England
+113981,54,2,Spain
+114004,66,1,Poland
+114023,351,1,Australia
+114147,330,1,Romania
+114161,39,1,United States
+114162,39,1,United States
+114168,2149,1,India
+114326,66,1,Poland
+114510,308,1,Portugal
+114512,2020,1,Peru
+114554,54,2,Spain
+114577,2017,1,Bolivia
+114579,2017,1,Bolivia
+114580,2018,1,Ecuador
+114581,2018,1,Ecuador
+114600,2017,1,Bolivia
+114604,351,1,Australia
+114615,2018,1,Ecuador
+114628,2012,1,China PR
+114640,39,1,United States
+114688,337,1,Paraguay
+115487,2018,1,Ecuador
+115489,41,1,Norway
+115494,17,2,France
+115517,2017,1,Bolivia
+115530,7,1,Brazil
+115536,338,1,Uruguay
+115694,2019,1,Venezuela
+115716,330,1,Romania
+116007,337,1,Paraguay
+116360,2012,1,China PR
+116361,2012,1,China PR
